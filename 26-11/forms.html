@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1> html form practice </h1>
+    <hr>
+    <h2> form no.1 </h2>
+    <form action="submit.php" method="post"></form>
+    <label for="first_name"> First Name </label>
+    <input type="text" id="username">
+    <br>
+    <br>
+
+    <label for="password"> password </label>
+    <input type="password" id="password">
+    <br>
+    <br>
+
+    <label for="email"> email </label>
+    <input type="text" id="email">
+    <br>
+
+    <button type="submit"> register </button>
+    </form>
+    <br><br>
+    <hr>
+    <h2>form no.2</h2>
+    <form action="" method="post">
+        <label for="user">name</label>
+        <input type="text" id="name">
+        <br><br>
+        <label for="email">email</label>
+        <input type="email" id="email">
+        <br><br>
+        <label for="password"> password</label>
+        <input type="password" id="password">
+        <br><br>
+        <label for="url">url</label>
+        <input type="url" id="url">
+        <button type="submit"> submit</button>
+    </form>
+    <br>
+    <hr>
+    <h2>form no.3</h2>
+    <form action="">
+        <label for="dob">date of birth</label>
+        <input type="date" name="dob" id="dob">
+
+        <label for="time">preferred time:</label>
+        <input type="time" name="time" id="time">
+        <label for="dtl"> dtl</label>
+        <input type="datetime-local" name="dtl" id="dtl">
+        <label for="month">month</label>
+        <input type="month" name="month" id="month">
+
+    </form>
+    </form>
+    <br>
+    <hr>
+    <h2>form no.4</h2>
+    <form>
+        <form action="">
+            <p>select your subs</p>
+            <label for="interest-html">subjects:</label>
+
+            <label for="interest">html</label>
+            <input type="checkbox" name="interest" value="html" id="interest">
+
+            <label for="interest">css</label>
+            <input type="checkbox" name="interest" value="css" id="interest">
+
+            <br>
+            <label for="interest">gender</label>
+            <label for="gender">male</label>
+            <input type="radio" name="gender" id="gender">
+
+            <label for="gender">female</label>
+            <input type="radio" name="gender" id="gender">
+        </form>
+    </form>
+
+    <br>
+    <hr>
+    <h2>form no.5</h2>
+    <form>
+        <form action="">
+            <label for="subjects">choose a subject </label>
+            <select name="subjects id=" value">
+                <option value="">select any</option>
+                <option value="html">html</option>
+                <option value="css">css</option>
+                <option value="js">js</option>
+            </select>
+
+
+        </form>"
+    </form>
+
+    <br>
+    <hr>
+    <h2>form no.6</h2>
+    <form action="">
+        <select name="technology">
+            <optgroup label="Web Dev">
+                <option value="html">Hyper Text Markup Language</option>
+                <option value="css">Cascading Style Sheet</option>
+                <option value="js">Java Script</option>
+            </optgroup>
+            <optgroup label="Programming">
+                <option value="python">python</option>
+                <option value="java">java</option>
+                <option value="c++">c++</option>
+            </optgroup>
+        </select>
+        <br><br>
+        <label for="f">feedback</label>
+        <textarea name="f" id="" rows="" cols="" placeholder="pl provide your feedback" maxlength="50">
+
+        </textarea>
+    </form>
+
+    <br>
+    <hr>
+    <h2>form no.7</h2>
+    <form>
+        <form action="" enctype="multipart/form-data">
+            <label for="">upload attachments</label>
+            <br>
+
+            <!-- <input type="file" accept=".png, .jpg, .peg">
+            <br>
+            <br>
+            <label for="">upload ur multiple files</label>
+            <br>
+            <input type="file" accept="image/*, .png">
+            <br>
+            <input type="color" id="color" name="" value="ff0000">
+            <br><br> -->
+            <input type="range" min="1" max="10" value="8">
+            <br>
+            <label for="">this is a disabled input</label>
+            <input type="text" id="" name="" value="xyz" disabled>
+
+             <label for="">this is a read only input</label>
+            <input type="text" id="" name="" value="abc" readonly>
+
+        </form>
+</body>
+
+</html>

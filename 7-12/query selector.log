@@ -1,0 +1,14 @@
+document.querySelector("h2")
+<h2 id=​"ijk">​this is a subheading​</h2>​
+document.querySelector(".para")
+<p class=​"para">​…​</p>​
+document.querySelectorAll(".para")
+NodeList(2) [p.para, p.para]
+paras[1].innerHTML
+VM1514:1 Uncaught ReferenceError: paras is not defined
+    at <anonymous>:1:1
+(anonymous) @ VM1514:1
+let paras=document.querySelectorAll(".para")
+undefined
+paras[1].innerHTML
+'Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus sapiente atque pariatur voluptate accusantium minima optio eligendi repellat architecto, suscipit magnam error aliquam quam maxime dolorem quo. Cupiditate, perspiciatis magni.\n    '

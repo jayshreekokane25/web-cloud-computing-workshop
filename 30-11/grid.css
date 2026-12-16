@@ -1,0 +1,17 @@
+ .container {
+     height: 200px;
+     width: 75% border:5px solid bisque;
+     display: grid;
+     background-color: aquamarine;
+     grid-template-columns: 25% 25% 25% 25%;
+     padding: 20px;
+
+ }
+
+ .nested_div {
+     height: 100px;
+     width: 150px;
+     background-color: red;
+     border: 2px solid black;
+     margin: 20px;
+ }

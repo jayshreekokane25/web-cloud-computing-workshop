@@ -1,0 +1,40 @@
+* {
+    padding: 0;
+    margin: 0;
+
+}
+
+div {
+    border: 2px solid black;
+    padding: 30px;
+    margin: 10px;
+}
+
+.cont1 {
+    height: 200px;
+    width: 900px;
+    background-color: rgb(88, 159, 222);
+    text-align: center;
+    display: flex;
+}
+
+.cont2 {
+    height: 200px;
+    width: 900px;
+    background-color: aliceblue;
+    text-align: center;
+    display: flex;
+}
+
+.cont3 {
+    height: 200px;
+    width: 900px;
+    background-color: rgb(190, 106, 236);
+    text-align: center;
+    display: flex;
+}
+
+.inner{
+    width: 200px;
+    background-color: rgb(231,148,234);
+}

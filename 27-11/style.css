@@ -1,0 +1,42 @@
+ body {
+    background-color: black;
+ }
+ h1{
+    background-color: antiquewhite;
+ }
+ /*#p1{
+    background-color: rgb(184, 60, 216);
+ }
+ #p2{
+    background-color: rgb(40, 204, 210);
+ }
+ #p3{
+    background-color: rgb(243, 162, 30);
+ }
+ #p4
+ {
+    background-color: brown;
+ } */
+  /*.even{
+    background-color: rgb(66, 229, 48);
+     font-size: small;
+  }
+  .odd{
+    background-color: rgb(109, 20, 233);
+    font-size: 20px;
+  }*/
+ 
+  /*div> div> p{ color: chartreuse; color: white;}*/
+
+  /*div> + p{ color: chartreuse; color: white;}
+
+
+  h3 {font-size:20px;} */
+
+  /*div>p :last-child{color: "pink";}*/
+
+  /*div>p :nth-child(2){color:cadetblue;}*/
+  div>p :nth-of-type(even){color: rgb(241, 147, 147);}
+  div>p :nth-of-type(odd){color: rgb(60, 228, 41);}
+
+

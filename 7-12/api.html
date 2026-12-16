@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Random User Generator</h1>
+    <button id="btn">get random user</button>
+    <div id="user_details">
+        <p id="name">user details will appear here</p>
+    </div>
+    <script>
+        let btn = document.getElementById("btn");
+        let user_details = document.getElementById("user_details");
+        btn.addEventListener("click", function () {
+            fetch("https://random1ser.me/api")
+                // convert response into json
+                .then(function (response) {
+                    return (response.json())
+
+                });
+        //  processed the opt data
+        .then(function (response_json) {
+                    
+                    let user = response_json.results[0];
+                    //    console.log(user);
+
+                    let full_name = user.name.title + user.name.first + " " + user.name.last;
+                    let gender = user.gender;
+                    let mail = user.email;
+                    user_details.innerHTML = `
+        <h3> user details </h3>
+        <p>Full name : ${fullname}</p>
+        <p>Gender: ${gender} </p>
+        <p>Email: ${mail}</p>
+        `
+                })
+
+                .catch(function (err) {
+                    user_details.innerHTML = "failed to fetch random user, see console for details"
+                    console.log(error);
+
+
+                })
+                ;
+        })
+    </script>
+</body>
+
+</html>

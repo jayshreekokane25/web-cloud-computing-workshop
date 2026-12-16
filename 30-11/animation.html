@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="hover.css">
+
+    <style>
+        div {
+            height: 300px;
+            width: 200px;
+            background-color: green;
+            border: 3px solid black;
+            animation-name: myanimation;
+            animation-duration: 3s;
+            animation-iteration-count: 4;
+            animation-delay: 2s;
+        }
+
+        @keyframes myanimation {
+            from {
+                background-color: yellow;
+            }
+
+            to {
+                background-color: aqua;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <p>hello world</p>
+    </div>
+    <div>
+        <h1 class="animate__animated animate__bounce">An animated element</h1>
+    </div>
+    <div>
+        <h1 class="hvr-grow">hover animate</h1>
+    </div>
+</body>
+
+</html>

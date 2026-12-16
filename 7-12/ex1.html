@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>New Example</h1>
+    <button id="btn">click here</button>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab provident ipsam, doloremque maxime quisquam nemo similique perspiciatis eveniet natus recusandae qui alias maiores et, assumenda soluta odio dolore quasi iste.</p>
+   <script>
+    function change_appearance(){
+        document.querySelector("p").innerHTML= "mouse inn..so change the text"
+       document.querySelector("div").style= "background-color:"
+        };
+    
+  
+
+
+    
+        let btn = document.getElementById("btn");
+        // btn.addEventListener("click", function() {
+        // document.querySelector("p").innerHTML= "new paragraph after the click"
+        btn.addEventListener("mouseover", change_appearance); 
+            //  document.querySelector("p").innerHTML= "mouse inn..so change the text"
+        
+        btn.addEventListener("mouseout", function() {
+             document.querySelector("p").innerHTML= "mouse out....so change the text"
+        });
+
+   </script>
+
+
+</body>
+
+</html>

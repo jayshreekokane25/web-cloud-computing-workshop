@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>example 2</h1>
+
+    <button id="btn">click me</button>
+    <p>1. Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis sapiente cupiditate debitis odit placeat
+        dignissimos vitae explicabo est hic, eos accusamus mollitia esse quam sit magni iste officiis minus quas.</p>
+    <p>2. paragraph</p>
+    <p>3. Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam quasi nihil assumenda impedit, soluta
+        debitis iure nulla a, aliquam at necessitatibus voluptatem ab explicabo molestiae consequuntur blanditiis quam
+        deleniti veniam!</p>
+    <script>
+        let btn = document.getElementById("btn")
+        btn.addEventListener("click", function () {
+            let paras = document.querySelectorAll("p")
+            paras.forEach(function (el) {
+                el.style.backgroundColor="blue";
+
+            });
+        })
+    </script>
+</body>
+
+</html>

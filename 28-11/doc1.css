@@ -1,0 +1,47 @@
+body {
+  /*  background: linear-gradient(to right, rgb(255,0,0), rgb(0, 255, 140),rgb(98, 0, 255),rgb(247, 0, 255));*/
+    
+  background-repeat: no-repeat;  
+  background-image: url("rose.webp");
+
+    
+    
+
+}
+
+
+
+h1 {
+    font-family:Arial;
+    font-style: italic;
+    text-decoration: underline;
+    text-decoration-color: blueviolet;
+    font-size: 50px;
+    /*border-style: double;
+    border-width: 10px;
+    border-color: yellowgreen;*/
+    text-align: left;
+    border: double 5px pink;
+    border-top: 5px dashed red;
+    border-bottom: 5px dashed red;
+    border-left: 5px dotted black;
+    border-right: 5px dotted black;
+    
+}
+
+p1 {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    border: solid 5px green;
+}
+
+
+p2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    border: double 5px orange; 
+}
+
+p3 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}

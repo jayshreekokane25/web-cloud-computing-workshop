@@ -1,0 +1,20 @@
+document.createElement("li")
+<li>​</li>​
+let new_sub=document.createElement("li")
+undefined
+new_s
+VM2076:1 Uncaught ReferenceError: new_s is not defined
+    at <anonymous>:1:1
+(anonymous) @ VM2076:1
+new_sub.innerHTML="chem"
+'chem'
+document.getElementById("subjects")
+<ul id=​"subjects">​…​</ul>​
+document.getElementById("subjects").appendchild(new_sub)
+VM2220:1 Uncaught TypeError: document.getElementById(...).appendchild is not a function
+    at <anonymous>:1:37
+(anonymous) @ VM2220:1
+document.getElementById("subjects").appendChild(new_sub)
+<li>​…​</li>​
+new_sub.remove()
+undefined

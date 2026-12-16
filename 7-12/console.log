@@ -1,0 +1,65 @@
+search?q=bootstrap&gs_lcrp=EgRlZGdlKgcIARBFGMIDMgcIABBFGMIDMgcIARBFGMIDMgcIAhBFGMIDMgcIAxBFGMIDMgcIBBBFGMIDMgcIBRBFGMIDMgcIBhBFGMIDMgcIBxBFGMID0gEKMTI0NDEyajBqN6gCCLACAQ&FORM=ANSPA1&PC=DCTS:80 [Intervention] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113
+manifest.json:1  Failed to load resource: the server responded with a status of 404 ()
+search?q=bootstrap&gs_lcrp=EgRlZGdlKgcIARBFGMIDMgcIABBFGMIDMgcIARBFGMIDMgcIAhBFGMIDMgcIAxBFGMIDMgcIBBBFGMIDMgcIBRBFGMIDMgcIBhBFGMIDMgcIBxBFGMID0gEKMTI0NDEyajBqN6gCCLACAQ&FORM=ANSPA1&PC=DCTS:148 Manifest fetch from https://www.bing.com/cricket/manifest.json failed, code 404
+manifest.json:1  Failed to load resource: the server responded with a status of 404 ()
+search?q=bootstrap&gs_lcrp=EgRlZGdlKgcIARBFGMIDMgcIABBFGMIDMgcIARBFGMIDMgcIAhBFGMIDMgcIAxBFGMIDMgcI…:1 Manifest fetch from https://www.bing.com/cricket/manifest.json failed, code 404
+manifest.json:1  Failed to load resource: the server responded with a status of 404 ()
+let user='jayshree'
+undefined
+let user2="jayshree"
+undefined
+let user3=(jayshree)
+VM224:1 Uncaught ReferenceError: jayshree is not defined
+    at <anonymous>:1:11
+(anonymous) @ VM224:1
+console.log(1+1)
+VM287:1 2
+undefined
+console.log
+ƒ log() { [native code] }
+console.log(user1)
+VM405:1 Uncaught ReferenceError: user1 is not defined
+    at <anonymous>:1:13
+(anonymous) @ VM405:1
+console.log(user 1)
+VM416:1 Uncaught SyntaxError: missing ) after argument list (at VM416:1:13)
+console.log(user)
+VM429:1 jayshree
+undefined
+console.log(user2)
+VM442:1 jayshree
+undefined
+console.log(user1)
+VM456:1 Uncaught ReferenceError: user1 is not defined
+    at <anonymous>:1:13
+(anonymous) @ VM456:1
+let message="hello ${user}"
+undefined
+let message="hello ${user5}"
+undefined
+let user4=jayshree;
+VM595:1 Uncaught ReferenceError: jayshree is not defined
+    at <anonymous>:1:11
+(anonymous) @ VM595:1
+let user4=(jayshree);
+VM607:1 Uncaught ReferenceError: jayshree is not defined
+    at <anonymous>:1:11
+(anonymous) @ VM607:1
+let user4='jayshree';
+undefined
+let message="hello ${user4}";
+undefined
+console.log(user4)
+VM709:1 jayshree
+undefined
+let message=`hello ${user4}`;
+undefined
+console.log(user4)
+VM737:1 jayshree
+undefined
+console.log (user4)
+VM749:1 jayshree
+undefined
+console.log (message)
+VM802:1 hello jayshree
+undefined
