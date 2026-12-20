@@ -1,57 +1,30 @@
 
 name: Deploy Static Website to S3
 
-'on':
+on:
   push:
     branches:
       - main
     paths:
-      - 'project-static-website-cicd/**'
-      - '.github/workflows/deploy-s3.yml'
-
-  workflow_dispatch:
+      - "projects/project-static-website-cicd/**"
+      - ".github/workflows/deploy-s3.yml"
 
 jobs:
-
-  # Job 1: Build
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-     
-- name: Validate project
-  run: |
-    if [ -d projects/project-static-website-cicd ] && [ -f projects/project-static-website-cicd/index.html ]; then
-      echo "Project validation successful"
-    else
-      echo "Build check failed: missing projects/project-static-website-cicd/index.html"
-      exit 1
-    fi
-
-
-  # Job 2: Unit tests
-  unit-tests:
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-      - name: Check website content
-        run: |
-          test -f project-static-website-cicd/index.html
-          test -s project-static-website-cicd/index.html
-
-
-  # Job 3: Deploy
   deploy:
     runs-on: ubuntu-latest
-    needs: unit-tests
+
     steps:
-      - name: Checkout Repository
+      - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Validate project
+        run: |
+          if [ -f "projects/project-static-website-cicd/index.html" ]; then
+            echo "Project validation successful"
+          else
+            echo "Missing index.html"
+            exit 1
+          fi
 
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v4
@@ -62,25 +35,4 @@ jobs:
 
       - name: Deploy to S3
         run: |
-          aws s3 sync project-static-website-cicd/ \
-            s3://${{ secrets.S3_BUCKET_NAME }} \
-            --delete
-
-
-  # Job 4: Deployment summary
-  deployment-summary:
-    runs-on: ubuntu-latest
-    needs: deploy
-    steps:
-      - name: Deployment Successful
-        run: |
-          echo "Website deployment completed!"
-          echo "Deployment Status: SUCCESS"
-
-  # Job 5: Notify team
-  notify-team:
-    runs-on: ubuntu-latest
-    needs: deployment-summary
-    steps:
-      - name: Notify team
-        run: 'echo "Team notified: deployment completed successfully."'
+          aws s3 sync projects/project-static-website-cicd/ s3://${{ secrets.S3_BUCKET_NAME }}/ --delete
