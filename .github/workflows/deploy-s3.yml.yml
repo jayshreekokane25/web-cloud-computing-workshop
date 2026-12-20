@@ -20,14 +20,16 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Validate project
-        run: |
-          if [ -d project-static-website-cicd ] && [ -f project-static-website-cicd/index.html ]; then
-            echo "Build check passed"
-          else
-            echo "Build check failed: missing project-static-website-cicd/index.html"
-            exit 1
-          fi
+     
+- name: Validate project
+  run: |
+    if [ -d projects/project-static-website-cicd ] && [ -f projects/project-static-website-cicd/index.html ]; then
+      echo "Project validation successful"
+    else
+      echo "Build check failed: missing projects/project-static-website-cicd/index.html"
+      exit 1
+    fi
+
 
   # Job 2: Unit tests
   unit-tests:
